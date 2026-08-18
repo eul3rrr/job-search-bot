@@ -137,8 +137,6 @@ Every transition is retained in the application timeline.
 .venv/bin/python -m pytest -q
 ```
 
-GitHub Actions runs the same suite on every push and pull request.
-
 ## Project layout
 
 ```text
