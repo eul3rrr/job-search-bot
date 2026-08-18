@@ -1,0 +1,27 @@
+# Private/local files
+candidate.md
+.env
+.env.*
+!.env.example
+
+# Runtime data and generated reports
+data/
+reports/
+cv/
+tasks/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
